@@ -1,3 +1,8 @@
+<style>
+a { text-decoration: none; }
+h1, h2, h3 { text-decoration: underline; }
+</style>
+
 <div align="center">
 
 # 👨‍💻 crossplatformdev
