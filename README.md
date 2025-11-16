@@ -1,8 +1,3 @@
-<style>
-a { text-decoration: none; }
-h1, h2, h3 { text-decoration: underline; }
-</style>
-
 <div align="center">
 
 # 👨‍💻 crossplatformdev
@@ -76,24 +71,6 @@ A web-based video wall application leveraging modern JavaScript technologies. Pe
 </td>
 </tr>
 </table>
-
----
-
-## 💼 Notable Projects
-
-### 🔧 Hardware & Embedded Systems
-- [TeamsPike](https://github.com/crossplatformdev/TeamsPIke) · Run TeamSpeak on Raspberry Pi for portable voice communication
-
-### 🎮 Game Development
-- [SpaceCrusadeEngine](https://github.com/crossplatformdev/SpaceCrusadeEngine) · Game engine for SpaceCrusade/SpaceHulk using libgdx
-
-### ⚡ Algorithms & Performance
-- [FastestIsPrime](https://github.com/crossplatformdev/FastestIsPrime) (C++) · High-performance prime number detection
-
-### 🛠️ Developer Tools
-- [Logisim-RUST](https://github.com/crossplatformdev/Logisim-RUST) · Digital circuit design tool reimplementation in Rust
-
----
 
 ## 🎯 Expertise
 
