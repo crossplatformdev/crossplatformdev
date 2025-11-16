@@ -11,6 +11,44 @@
 
 ---
 
+## ⭐ Featured Project: Libre8
+
+<div align="center">
+
+### 🖥️ [Libre8 - Open Source 8-bit Computer](https://github.com/crossplatformdev/Libre8)
+
+![Language](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Platform](https://img.shields.io/badge/Logisim-blue?style=flat-square)
+
+</div>
+
+An ambitious open-source 8-bit computer project inspired by the SAP-1 (Simplest As Possible) architecture. Libre8 is a fully functional computer featuring four 8-bit registers and a 24-bit memory address space supporting up to 16MB of RAM. The hardware is designed in Logisim, while the microcode and compiler are implemented in Java, achieving simulation speeds up to 4.1 KHz.
+
+**💡 This is my flagship project and I'm actively seeking contributors!**
+
+**🚀 What makes Libre8 special:**
+- Complete 8-bit computer architecture from the ground up
+- Cross-platform development (thanks to Java and Logisim)
+- Assembly-like programming with straightforward syntax
+- Educational and perfect for learning computer architecture
+- Fully open-source hardware and software
+
+**🤝 How you can contribute:**
+- Implement new assembly instructions or features
+- Optimize the compiler and microcode
+- Improve circuit designs and hardware simulations
+- Create example programs and tutorials
+- Enhance documentation for newcomers
+- Test and report bugs
+
+**📚 Getting Started:**
+```bash
+git clone https://github.com/crossplatformdev/Libre8.git
+```
+
+Visit the repository for circuit diagrams, code examples, and comprehensive documentation. Whether you're interested in retro computing, hardware emulation, or educational computer architecture, Libre8 offers an exciting platform to learn and contribute!
+
+---
+
 ## 🌟 Pinned Projects
 
 <table>
