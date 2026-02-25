@@ -56,7 +56,7 @@ Visit the repository for circuit diagrams, code examples, and comprehensive docu
 <td width="50%" valign="top">
 
 ### 🖥️ [uConsole Image Builder](https://github.com/crossplatformdev/uConsole-Image-Builder)
-![Stars](https://img.shields.io/github/stars/crossplatformdev/uConsole-Image-Builder?style=flat-square) ![Language](https://img.shields.io/badge/Shell-89e051?style=flat-square)
+![Stars](https://img.shields.io/github/stars/crossplatformdev/uConsole-Image-Builder?style=flat-square) ![Forks](https://img.shields.io/github/forks/crossplatformdev/uConsole-Image-Builder?style=flat-square) ![Language](https://img.shields.io/badge/Shell-89e051?style=flat-square)
 
 Build custom firmware images for ClockworkPi's uConsole devices (CM3, CM4 & CM5). This comprehensive collection of BASH scripts simplifies the process of creating tailored operating system images for the uConsole platform.
 
@@ -108,6 +108,23 @@ A web-based video wall application leveraging modern JavaScript technologies. Pe
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### ⌚ [ElijaxApps Watchy](https://github.com/crossplatformdev/ElijaxApps_Watchy)
+![Stars](https://img.shields.io/github/stars/crossplatformdev/ElijaxApps_Watchy?style=flat-square) ![Forks](https://img.shields.io/github/forks/crossplatformdev/ElijaxApps_Watchy?style=flat-square) ![Language](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c) ![Platform](https://img.shields.io/badge/ESP32--S3-green?style=flat-square)
+
+A feature-rich firmware for SQFMI Watchy smartwatches featuring 76+ integrated watchfaces, a unified UiSDK framework, and a full suite of network-enabled apps.
+
+**🎨 Highlights:**
+- 76+ watchfaces with dark/light theme support
+- Network apps: WiFi, NTP sync, weather, and more
+- BLE OTA firmware updates
+
+</td>
+<td width="50%" valign="top">
+</td>
+</tr>
 </table>
 
 ## 🎯 Expertise
@@ -148,7 +165,7 @@ A web-based video wall application leveraging modern JavaScript technologies. Pe
 
 <div align="center">
 
-**21** Public Repositories · **39** ⭐ Top Project · Active Since **2012**
+**22** Public Repositories · **50** ⭐ Top Project · **6** 🍴 Top Forks · Active Since **2012**
 
 </div>
 
